@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Palworld Breeding Calculator (2026) | Tools2Do</title>
+
+<meta name="description" content="Find Palworld breeding combos, reverse breeding, and chains instantly.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<h1>Palworld Breeding Calculator</h1>
+
+<input id="search1" placeholder="Parent 1">
+<div id="list1" class="dropdown"></div>
+
+<input id="search2" placeholder="Parent 2">
+<div id="list2" class="dropdown"></div>
+
+<button onclick="calculate()">Calculate</button>
+
+<div id="resultCard"></div>
+
+<hr>
+
+<input id="target" placeholder="Find how to get a Pal">
+<button onclick="showChain()">Find Chain</button>
+
+<div id="chain"></div>
+
+</div>
+
+<script src="pals.js"></script>
+<script src="engine.js"></script>
+
+</body>
+</html>
